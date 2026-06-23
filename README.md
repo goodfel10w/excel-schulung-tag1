@@ -9,6 +9,7 @@ Willkommen! Hier liegen die Materialien für **Tag 1** des Kompaktkurses
 |-------|--------------|
 | `folien.html` | Der komplette **Foliensatz für Tag 1**. Einfach die Datei im Browser öffnen (Doppelklick) – keine Installation nötig. |
 | `Schulung_Excel-VBA.xlsx` | Die **Arbeitsmappe**, mit der wir alle Übungen machen (Blätter *Artikel, Bestellungen, Umsatz, Tickets, Rohdaten*). |
+| `Excel-Schulung_Aufgaben.xlsx` | Das **komplette Aufgaben-Spreadsheet**: Übersicht, alle Datenblätter **und** je ein Blatt pro Set mit den **Anweisungen** – **ohne** Lösungen. |
 | `aufgaben/` | Die **Aufgabenblätter** zu den sechs Sets von Tag 1 (als PDF). |
 
 ## Foliensatz bedienen
